@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+    --bg-color: #000;
+    --snd-bg-color: #111;
+    --text-color:#fff;
+    --main-color:#45ffca;
+}
+        *{
+            font-size: larger;
+            color: var(--text-color);
+            background-color: var(--snd-bg-color);
+        }
+        h1{
+            text-align: center;
+            border: 5px solid black;
+            border-radius: 56px;
+        }
+        .a{
+            border: 2px solid var(--main-color);
+            border-radius: 10px;
+            margin-top: 25px;
+            text-align: center;
+        }
+        .b{
+            border: 2px solid var(--main-color);
+            border-radius: 10px;
+            margin-top: 25px;
+            text-align: center;
+            /* float: right; */
+        }
+        .a:hover{
+            cursor: pointer;
+            background-color:var(--main-color) ;
+            font-weight: 800;
+            border: 2px solid #45ffca;
+            padding: 5px;
+            transition: 0.5s ease-in-out;
+        }
+        .b:hover{
+            cursor: pointer;
+            background-color:var(--main-color) ;
+            font-weight: 800;
+            border: 2px solid #45ffca;
+            padding: 5px;
+            transition: 0.5s ease-in-out;
+        }
+        .div{
+            text-align: center;
+            padding: 15px;
+            border: 2px solid var(--main-color);
+            border-radius: 56px;
+        }
+        .i{
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="div"><span>Payment</span>Process</div>
+    <ul>
+        <li>
+    <span class="a" onclick="openqr()">UPI payments
+    </span></li></ul>
+    <p>UPI payment includes scan and pay form any apps such as</p>
+    <ul class="i">
+        <li>Phone pe</li>
+        <li>Google pay</li>
+        <li>Paytm</li>
+    </ul>
+    <script>
+        function openqr(){
+            window.location.href='load.html'
+        }
+    </script>
+    <ul><li>
+    <span class="b" onclick="opencredit()">Credit card payments</span></li></ul>
+    <p>This accepts all atm payments such as</p>
+    <ul class="i">
+        <li>Axis bank</li>
+        <li>Canara bank</li>
+        <li>HDFC bank</li>
+    </ul>
+    <script>
+        function opencredit(){
+            window.location.href='plan2.html'
+        }
+    </script>
+</body>
+</html>

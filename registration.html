@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Membership Registration</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="form-container">
+    <a href="#" class="logo1">Team <span>Fitness</span></a>
+    <h1>Join Our Gym</h1>
+    <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="text" id="dob" name="dob" placeholder="MM/DD/YYYY" required>
+
+        <label for="goal">Fitness Goals:</label>
+        <select id="goal" name="goal" required>
+            <option value="">---Select your goal---</option>
+            <option value="weight_loss">Weight Loss</option>
+            <option value="muscle_gain">Muscle Gain</option>
+            <option value="general_fitness">General Fitness</option>
+            <option value="endurance">Endurance</option>
+            <option value="flexibility">Flexibility</option>
+        </select>
+        <!-- <label for="goal">Plan</label>
+        <select id="goal" name="goal" required>
+            <option value="">---Select plan---</option>
+            <option value="weight_loss">BASIC(1 MONTH)</option>
+            <option value="muscle_gain">ADVANCED(3 MONTHS)</option>
+            <option value="general_fitness">PREMIUM(6 MONTHS)</option>
+        </select> -->
+
+        <!-- <label for="password">Create Password:</label>
+        <input type="password" id="password" name="password" required> -->
+<div class="sub">
+        <input type="submit"class="nav-btn" onclick="openpayment()" value="Register">
+        <script>
+            function openpayment(){
+                window.location.href='r_p.html'
+            }
+        </script>
+    </div>
+    </form>
+</div>
+
+</body>
+</html>

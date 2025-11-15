@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+    --bg-color: #000;
+    --snd-bg-color: #111;
+    --text-color:#fff;
+    --main-color:#45ffca;
+}
+.cen{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 800;
+}
+.b{
+    font-size: 25px;
+    text-align: center;
+    padding: 30px;
+}
+.bor{
+    padding: 5px;
+    border: 2px solid var(--main-color);
+    border-radius: 15px;
+}
+.bor:hover{
+    cursor: pointer;
+    background-color: var(--main-color);
+    color: var(--text-color);
+    transform:translate(5px);
+}
+.right{
+    float: right;
+    margin-top: -25px;
+}
+p{
+    font-size: 1.2rem;
+}
+.note{
+    border: 2px solid var(--main-color);
+}
+        *{
+            color: white;
+            background-color: black;
+            text-decoration: none;
+        }
+        span{
+            color: var(--main-color);
+        } 
+    </style>
+</head>
+<body>
+    <div class="cen">
+    <a  href="#"><span>Select</span> Plans</a></div>
+    <div class="b">
+        <span class="bor" onclick="openp1()">Basic</span>
+        <script>
+            function openp1(){
+                window.location.href='p_b.html'
+            }
+        </script>
+    </div>
+    <div class="b">
+        <span class="bor" onclick="openp2()">Advanced</span>
+        <script>
+            function openp2(){
+                window.location.href='p_a.html'
+            }
+        </script>
+    </div>
+    <div class="b">
+        <span class="bor" onclick="openp3()">Premium</span>
+        <script>
+            function openp3(){
+                window.location.href='p_p.html'
+            }
+        </script>
+    </div>
+    <div class="note">
+        <ul>
+            <li>
+                Note:-
+            </li>
+        </ul>
+        <p>The above displayed plans represent individually,after clicking on the desired plan a QR Scanner is displyed which on scanning with any application displays a fixed amount to be paid as per the course selected 500,1000,1500 indian rupeess for Basic,Advanced and Premium respectively,all you have to do is just scan the Qr and pay the amount to enjoy our membership,Thank you</p>
+        <span class="right">-Team Fitness</span>
+    </div>
+    <!-- <H1 style="text-align: center">SCAN AND PAY</H1> -->
+    <div class="img">
+</div>
+</body>
+</html>

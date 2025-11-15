@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Loading Example</title>
+    <style>
+        :root{
+    --bg-color: #000;
+    --snd-bg-color: #111;
+    --text-color:#fff;
+    --main-color:#45ffca;
+}
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color:var(--snd-bg-color)
+        }
+        #loader {
+            border: 16px solid #f3f3f3; /* Light grey */
+            border-top: 16px solid var(--main-color); /* Blue */
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            animation: spin 2s linear infinite;
+            display: none; /* Hidden by default */
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="loader"></div>
+    <script>
+        // Show the loader after 2 seconds and redirect
+        setTimeout(function() {
+            // Show the loading animation
+            const loader = document.getElementById('loader');
+            loader.style.display = 'block';
+
+            // Redirect to the next page after an additional 2 seconds
+            setTimeout(function () {
+                window.location.href ='basic.html'; // Replace with your target URL
+            }, 2000);
+        }, );
+    </script>
+</body>
+</html>
